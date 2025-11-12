@@ -1,0 +1,110 @@
+/* static/main.css - PHIÊN BẢN HOÀNG ĐẾ NGỌC AN 2025 - ĐÈ LÊN FILE CŨ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* { font-family: 'Poppins', sans-serif !important; }
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    transition: all 0.4s ease;
+    margin: 0;
+    padding: 0;
+}
+
+body.dark-mode {
+    background: #0f0f0f !important;
+    color: #e0e0e0 !important;
+}
+
+/* Card sản phẩm siêu đẹp */
+.card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: none !important;
+    border-radius: 20px !important;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3) !important;
+}
+
+.card:hover {
+    transform: translateY(-20px) scale(1.05) !important;
+    box-shadow: 0 25px 50px rgba(102, 126, 234, 0.5) !important;
+    z-index: 10;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+    transition: all 0.6s ease;
+}
+
+.card-img-top:hover {
+    transform: scale(1.2);
+}
+
+/* Nút bấm hoàng kim */
+.btn-primary {
+    background: linear-gradient(45deg, #667eea, #764ba2) !important;
+    border: none !important;
+    border-radius: 50px !important;
+    padding: 12px 35px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px) scale(1.1) !important;
+    box-shadow: 0 15px 30px rgba(102, 126, 234, 0.6) !important;
+}
+
+/* Back to top */
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    z-index: 9999;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.back-to-top:hover {
+    transform: scale(1.2);
+}
+
+/* Dark mode button */
+.dark-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    background: rgba(0,0,0,0.5);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    color: white;
+    font-size: 20px;
+}
+
+/* Loading skeleton */
+.skeleton {
+    background: #ddd;
+    border-radius: 10px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}

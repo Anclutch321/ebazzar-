@@ -1,0 +1,4 @@
+mở mysql trong phpmyadmin của xampp tạo database: ecommerce và import ecommerce.sql
+cách chạy:
+.\venv\Scripts\activate
+python run.py

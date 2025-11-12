@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %} {{ product.name }} - Ebazzar {% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/">Trang chủ</a></li>
+            <li class="breadcrumb-item active">{{ product.name }}</li>
+        </ol>
+    </nav>
+
+    <div class="row">
+        <div class="col-md-6">
+            <img src="{{ url_for('static', filename='profile_pics/' + product.image) if product.image else '/static/img/default.jpg' }}" 
+                 class="img-fluid rounded shadow" style="height: 500px; object-fit: cover;">
+        </div>
+        <div class="col-md-6">
+            <h1 class="display-4 fw-bold text-primary">{{ product.name }}</h1>
+            <p class="text-warning fs-2">★★★★★ (999+ đánh giá)</p>
+            <h2 class="text-danger fw-bold">{{ "{:,.0f}".format(product.price) }}₫</h2>
+            <p class="lead">{{ product.description }}</p>
+            
+            <div class="my-4">
+                <button class="btn btn-primary btn-lg px-5 me-3">
+                    <i class="bi bi-cart-plus"></i> Thêm vào giỏ
+                </button>
+                <button class="btn btn-danger btn-lg px-5">Mua ngay</button>
+            </div>
+
+            <div class="alert alert-success mt-3">Đã thêm vào giỏ hàng thành công!</div>
+        </div>
+    </div>
+
+    <hr class="my-5">
+    <h3>Sản phẩm liên quan</h3>
+    <div class="row">
+        <div class="col-md-3">
+            <div class="card h-100">
+                <img src="/static/profile_pics/laptop.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h6>Laptop Gaming Pro</h6>
+                    <p class="text-danger">25,000,000₫</p>
+                </div>
+            </div>
+        </div>
+        <!-- Thêm 3 cái nữa giống vậy -->
+    </div>
+</div>
+{% endblock %}
